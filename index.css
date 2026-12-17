@@ -1,0 +1,6 @@
+body{
+    margin: 250;
+    background-color: rgb(148, 241, 241);
+
+    background-image: -o-linear-gradient(350px);
+}
